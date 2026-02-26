@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>CypherLink</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<header>
+
+<div>
+
+<h1>CypherLink</h1>
+
+<p>Easy, Simple and Fast</p>
+
+</div>
+
+
+<div class="mode-buttons">
+
+<button onclick="setMode('encrypt')">Encrypt</button>
+
+<button onclick="setMode('decrypt')">Decrypt</button>
+
+</div>
+
+
+</header>
+
+
+
+<div class="container">
+
+
+<h2 id="title">Encryption Tool</h2>
+
+
+
+<div class="main-box">
+
+
+<div class="left">
+
+
+<label>Enter Text</label>
+
+<textarea id="input"></textarea>
+
+
+
+<label>Select Algorithm</label>
+
+<select id="algorithm">
+
+<option value="caesar">Caesar Cipher</option>
+
+<option value="rsa">RSA Cipher</option>
+
+</select>
+
+
+
+<label>Shift Key</label>
+
+<input type="number" id="shift" value="3">
+
+
+
+<button onclick="process()" id="actionBtn">
+
+Encrypt
+
+</button>
+
+
+</div>
+
+
+
+<div class="right">
+
+
+<label>Result</label>
+
+<textarea id="output" readonly></textarea>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
